@@ -1,3 +1,5 @@
+> **Note:** the hackathon project is complete and has been judged (submitted state: tag `hackathon-submission`). Ongoing research continues in a separate repository, `sentinelx-brain`, which is private (no link).
+
 # Sentinel X
 
 **Sentinel X: a verification-first guard for AI agents and vibe-coded sites. Models propose; deterministic code and independent tests decide.**
